@@ -1,0 +1,158 @@
+# Human Workplace Intelligence System
+
+## Overview
+Human Workplace Intelligence System is a behavioral analytics and machine learning project designed to understand what drives employee effectiveness in modern organizations.
+
+This project combines psychology, workplace behavior, and machine learning to analyze employee readiness, company support, and personal stability.
+
+---
+
+## Problem Statement
+Many companies try to improve productivity through external changes such as policies, incentives, and management systems.
+
+However, employee effectiveness is influenced by deeper internal factors such as:
+
+- Skill fit
+- Motivation
+- Focus control
+- Discipline
+- Emotional stability
+- Career clarity
+- Learning agility
+- Manager support
+- Recognition
+- Work alignment
+
+This project analyzes which factors actually matter most.
+
+---
+
+## Dataset
+Synthetic dataset of **300 employee profiles** built using realistic workplace behavioral patterns.
+
+### Employee Categories
+- High Potential
+- Average
+- Struggling
+
+### Features Included
+- Skill_Fit
+- Learning_Agility
+- Adaptability
+- Career_Clarity
+- Initiative_Level
+- Stress_Resilience
+- Emotional_Stability
+- Motivation_Level
+- Purpose_Alignment
+- Authenticity_Score
+- Focus_Control
+- Discipline_Consistency
+- Sleep_Quality
+- Skill_Depth
+- Manager_Support
+- Recognition
+- Team_Belonging
+- Role_Fit
+- Growth_Opportunity
+- Leadership_Trust
+- Creativity_Utilization
+- Self_Confidence_Index
+- Financial_Stability
+- Employee_Effectiveness
+- Burnout_Resistance
+- Training_Readiness
+- Leadership_Potential
+
+---
+
+## Feature Engineering
+Three composite intelligence scores were created:
+
+### Employee Readiness Score
+Measures:
+- capability
+- motivation
+- focus
+- discipline
+- learning ability
+
+### Company Support Score
+Measures:
+- manager support
+- recognition
+- growth opportunities
+- trust
+- belonging
+
+### Stability Score
+Measures:
+- emotional stability
+- sleep quality
+- financial confidence
+- stress resilience
+
+---
+
+## Machine Learning Model
+Model Used:
+**Random Forest Regressor**
+
+### Performance
+- **R² Score:** 0.79
+- **MAE:** 0.88
+
+This indicates strong predictive ability.
+
+---
+
+## Key Findings
+Top drivers of employee effectiveness:
+
+1. Employee Readiness Score
+2. Motivation Level
+3. Focus Control
+4. Discipline Consistency
+5. Stability Score
+
+### Insight
+Employee performance is primarily driven by **internal readiness**, while company support acts as a secondary amplifier.
+
+---
+
+## Tech Stack
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Jupyter Notebook
+
+---
+
+## Project Structure
+```text
+Human_Workplace_Intelligence/
+│
+├── data/
+├── notebook/
+├── src/
+├── README.md
+├── requirements.txt
+└── .gitignore
+```
+
+---
+
+## Future Scope
+- Employee risk prediction
+- Burnout detection system
+- Hiring suitability scoring
+- Workplace recommendation engine
+- HR dashboard visualization
+
+---
+
+## Author
+**Brundavani Medapureddy**
